@@ -22,7 +22,7 @@ Welcome to the supermarket project wiki. This is our team's documentation hub.
 | Name | GitHub | Role |
 |---|---|---|
 | Henry Payne | @hep1512 | Backend, Routing, Documentation |
-| Junhao Shen | @username | Frontend, Testing |
+| Junhao Shen | @Junhao66666 | Frontend, Testing |
 | Charlelie Chagas Poinsot | @username | Database design, Data handling |
 | Ella Ford | @username | Role |
 
