@@ -1,6 +1,6 @@
-# 📚 Project Wiki — Home
+# 📚 Supermarket Wiki — Home
 
-Welcome to the project wiki. This is your team's living documentation hub — update it as your project evolves.
+Welcome to the supermarket project wiki. This is our team's documentation hub.
 
 ---
 
