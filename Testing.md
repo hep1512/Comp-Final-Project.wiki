@@ -21,24 +21,27 @@ We use:
 Automated tests are implemented using Kotlin testing tools and Ktor’s test engine.
 
 ### ✅ Unit Tests
-- Validate individual functions and business logic
+- Validate basic logic and input handling
 - Fast and isolated
 - Examples:
-  - Price calculations
-  - Basket logic
-  - Input validation
+   - Cart total calculation
+   - Inventory update logic
+   - Empty input validation
+   - Negative value validation
+   - Invalid quantity validation
 
 ### 🔗 Integration Tests
-- Test full request → response cycle
+- Test simple request → response behaviour
+- Used to check that important pages/routes load correctly
 - Include:
-  - API routes
-  - Database (Neon PostgreSQL)
-  - Authentication (JWT)
+  - Product page route
+  - Page response status
+  - Basic route availability
 
 Examples:
-- User login returns valid JWT
-- Adding item updates database correctly
-- Protected routes require authentication
+- Products page returns a successful response
+- Invalid inputs are handled in test cases
+- Core logic tests pass successfully using Gradle
 
 ---
 
