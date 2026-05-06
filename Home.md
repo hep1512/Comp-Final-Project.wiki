@@ -47,9 +47,5 @@ Welcome to the supermarket project wiki. This is our team's documentation hub.
 
 - [Repository](../)
 - [Issues](../issues)
-- [Pull Requests](../pulls)
-- [Project Board](../projects)
 
 ---
-
-> **Note:** This wiki is a working document. Pages should be updated throughout the project — not written once and forgotten. Rough notes are fine.
