@@ -80,7 +80,7 @@ User personas representing the key people who will use the system. Room to updat
 - Often places orders late after work
 - Needs fast decision-making and checkout flow
 
-### 🔗 Linked Job Stories
+### Linked Job Stories
 - JS-002 (Secure login for quick access)
 - JS-012 (Basket management for fast checkout)
 - JS-011 (Clear product information for quick decisions)
