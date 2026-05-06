@@ -12,6 +12,7 @@ Welcome to the supermarket project wiki. This is our team's documentation hub.
 | [Personas](Personas) | User personas developed from research |
 | [Job Stories](Job-Stories) | Job stories capturing user needs |
 | [Design & Planning](Design-and-Planning) | Wireframes, UI decisions, and planning docs |
+| [Testing](Testing) | Manual and automated testing via Kotlin and GitHub |
 | [Database Diagrams](Database-Diagrams) | ER diagrams and schema documentation |
 | [Class Diagrams](Class-Diagrams) | UML class diagrams and architecture |
 
