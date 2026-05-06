@@ -4,78 +4,79 @@ User personas representing the key people who will use the system. Updated as we
 
 ---
 
-## How to Add a Persona
+## Persona 1 — George Smith
 
-Copy the template below and fill in the details. Add a photo/avatar if you have one (drag an image into the wiki editor).
-
----
-
-## Persona 1 — [Name]
-
-> _"A short quote that captures their attitude or main frustration."_
+> "I just want to do my weekly shop quickly without things going wrong."
 
 | | |
 |---|---|
-| **Name** | |
-| **Age** | |
-| **Occupation** | |
-| **Tech Comfort** | Low / Medium / High |
-| **Location** | |
+| **Name** | George Smith |
+| **Age** | Not specified |
+| **Occupation** | Parent / Household shopper |
+| **Tech Comfort** | Medium |
+| **Location** | Home-based (online grocery shopping) |
 
 ### 🎯 Goals
-- 
-- 
-- 
+- Complete weekly food shopping quickly and efficiently
+- Stay within household budget
+- Ensure correct or acceptable substitutions when items are unavailable
 
 ### 😤 Frustrations / Pain Points
-- 
-- 
-- 
+- Incorrect or unsuitable substitutions (sometimes disables substitutions entirely)
+- Inaccurate stock information causing wasted time selecting items
+- Repetitive weekly ordering of the same products
 
 ### 💡 Motivations
-- 
-- 
+- Save time on household shopping
+- Maintain consistent household food supply
+- Avoid unnecessary stress during ordering
 
 ### 📱 Behaviours & Context
-> How/when/where do they interact with a system like ours?
-
-- 
-- 
+- Shops weekly from home
+- Reuses previous shopping lists
+- Prioritises speed and accuracy over browsing or discovery
 
 ### 🗒️ Notes
-> Any extra context from user research, interviews, or assumptions
+- Has low interest in marketing or product discovery
+- Focused purely on efficiency and reliability
 
 ---
 
-## Persona 2 — [Name]
+## Persona 2 — Amy
 
-> _"Quote"_
+> "I just want to quickly order groceries and know they’ll arrive on time."
 
 | | |
 |---|---|
-| **Name** | |
-| **Age** | |
-| **Occupation** | |
-| **Tech Comfort** | Low / Medium / High |
-| **Location** | |
+| **Name** | Amy |
+| **Age** | 29 |
+| **Occupation** | Full-time worker |
+| **Tech Comfort** | High |
+| **Location** | Urban / mobile-first user |
 
 ### 🎯 Goals
-- 
-- 
+- Place a quick and reliable grocery order
+- Receive confirmed delivery within available time slots
+- Track order status clearly (confirmed → dispatched → delivered)
 
 ### 😤 Frustrations / Pain Points
-- 
-- 
+- Cluttered mobile interface makes navigation difficult
+- Difficulty editing or cancelling orders after placement
+- Privacy concerns around saving payment details
 
 ### 💡 Motivations
-- 
-- 
+- Convenience due to limited free time
+- Fast checkout experience
+- Reliable delivery tracking
 
 ### 📱 Behaviours & Context
-- 
-- 
+- Shops on mobile while multitasking
+- Often places orders late after work
+- Needs fast decision-making and checkout flow
 
 ### 🗒️ Notes
+- Does not want to understand backend processes
+- Prefers minimal interaction and clear UI
 
 ---
 
@@ -108,6 +109,12 @@ Copy the template below and fill in the details. Add a photo/avatar if you have 
 - 
 
 ### 🗒️ Notes
+
+---
+
+## Persona 4 — [Optional placeholder for future expansion]
+
+> _Add additional personas if needed_
 
 ---
 
