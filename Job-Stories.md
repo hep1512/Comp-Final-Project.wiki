@@ -22,7 +22,7 @@ Job stories are linked to personas where relevant.
 | JS-010 | Customer | When I want to place an order | view the prices of similar items that I am searching for | know I am getting a good deal and choose the best product | Medium |
 | JS-011 | Customer | When I am browsing for a product | view key information such as quantity, ingredients, and allergens | ensure the product is suitable for me | High |
 | JS-012 | Customer | When I add items to my basket | review and update my selected items | manage my order before checkout | High |
-| JS-013 | Customer | When I am browsing for a product | see product recommendations based on my history | save time shopping and explore new options | High |
+| JS-013 | Customer | When I am browsing for a product | see product recommendations based on my history | save time shopping and explore new options | Low |
 
 ---
 
