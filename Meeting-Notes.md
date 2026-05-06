@@ -16,7 +16,7 @@ Copy the relevant template below, fill it in, and paste it at the **top** of the
 
 ### Retrospective — Sprint Meeting | 05/05/2026
 
-**Attendees:** Junhao Shen, 
+**Attendees:** Junhao Shen, Henry Payne
 
 #### ✅ What Went Well
 
@@ -42,6 +42,42 @@ Copy the relevant template below, fill it in, and paste it at the **top** of the
 ## 📅 Sprint Planning Meetings
 
 ---
+
+
+### Retrospective — Sprint Meeting | 24/03/2026
+
+**Attendees:** Junhao Shen, Henry Payne
+
+#### ✅ What Went Well
+
+- We reviewed the progress of the main project features.
+- The frontend pages were starting to take shape, including products, cart and orders pages.
+- The backend routes were also being worked on, so we started checking how the pages should connect with the backend.
+- The team discussed what parts were already working and what still needed more work.
+
+#### ❌ What Didn't Go Well
+
+- Some pages were not fully connected to the backend routes yet.
+- There was still some confusion about which parts depended on the database.
+- Some features needed to be checked again because the frontend and backend did not always match.
+- Testing had not been fully started yet, so we realised it needed to be added soon.
+
+#### 🔧 What We'll Improve Next Sprint
+
+- Connect the frontend pages with the correct backend routes.
+- Start writing automated tests for basic functions and important pages.
+- Check the database structure and make sure it matches the features.
+- Keep updating the documentation so it matches the actual project work.
+
+#### 📊 Sprint Velocity / Notes
+> Brief summary of what was completed vs planned
+
+--- In this meeting, we mainly checked the middle-stage progress of the project. Some frontend and backend work had been started, but we still needed to connect parts together and begin testing. The meeting helped us see what was missing and what needed to be finished next.
+
+## 📅 Sprint Planning Meetings
+
+---
+
 
 ### Sprint [N] Planning | DD/MM/YYYY
 
