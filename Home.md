@@ -9,8 +9,8 @@ Welcome to the supermarket project wiki. This is our team's documentation hub.
 | Section | Description |
 |---|---|
 | [Meeting & Retrospective Notes](Meeting-Notes) | Sprint meetings, stand-ups, and retrospectives |
-| [Personas](Personas) | User personas developed from research |
 | [Job Stories](Job-Stories) | Job stories capturing user needs |
+| [Personas](Personas) | User personas developed from research |
 | [Design & Planning](Design-and-Planning) | Wireframes, UI decisions, and planning docs |
 | [Testing](Testing) | Manual and automated testing via Kotlin and GitHub |
 | [Database Diagrams](Database-Diagrams) | ER diagrams and schema documentation |
