@@ -6,7 +6,7 @@ Job stories are linked to personas where relevant.
 
 ---
 
-## 🔐 Authentication & Account Management
+## Authentication & Account Management
 
 | ID | Persona | When... | I want to... | So I can... | Priority |
 |---|---|---|---|---|---|
@@ -15,17 +15,18 @@ Job stories are linked to personas where relevant.
 
 ---
 
-## 🛒 Customer Features — Shopping & Browsing
+## Customer Features — Shopping & Browsing
 
 | ID | Persona | When... | I want to... | So I can... | Priority |
 |---|---|---|---|---|---|
 | JS-010 | Customer | When I want to place an order | view the prices of similar items that I am searching for | know I am getting a good deal and choose the best product | Medium |
 | JS-011 | Customer | When I am browsing for a product | view key information such as quantity, ingredients, and allergens | ensure the product is suitable for me | High |
 | JS-012 | Customer | When I add items to my basket | review and update my selected items | manage my order before checkout | High |
+| JS-013 | Customer | When I am browsing for a product | see product recommendations based on my history | save time shopping and explore new options | High |
 
 ---
 
-## 👨‍💼 Employee Features — Order & Inventory Management
+## Employee Features — Order & Inventory Management
 
 | ID | Persona | When... | I want to... | So I can... | Priority |
 |---|---|---|---|---|---|
@@ -35,7 +36,7 @@ Job stories are linked to personas where relevant.
 
 ---
 
-## ⚙️ Settings & Administration
+## Settings & Administration
 
 | ID | Persona | When... | I want to... | So I can... | Priority |
 |---|---|---|---|---|---|
@@ -44,12 +45,11 @@ Job stories are linked to personas where relevant.
 
 ---
 
-## 🗒️ Notes & Decisions
+## Notes & Decisions
 
-> Record any discussions about job story priorities or changes here
-
-- Job stories prioritised based on MVP requirements
+- Job stories prioritised based on user, employee and admin requirements
 - Focus placed on core shopping and inventory functionality
+- Less focus on nice to have features that are not highest priority
 
 ---
 
@@ -57,6 +57,6 @@ Job stories are linked to personas where relevant.
 
 | Priority | Meaning |
 |---|---|
-| **High** | Core to MVP — must be delivered |
+| **High** | Core to product, must be delivered |
 | **Med** | Important but not launch-blocking |
-| **Low** | Nice to have / future sprint |
+| **Low** | Nice to have / Extension feature |
