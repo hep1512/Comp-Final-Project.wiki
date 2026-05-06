@@ -105,17 +105,18 @@ We tested:
 
 ## 🚧 Future Improvements
 
-- Increase automated frontend testing
-- Add end-to-end (E2E) testing
-- Improve coverage reporting tools
+- Add more integration tests for full user flows, such as login, cart and checkout
+- Add GitHub Actions CI/CD so tests can run automatically on every push
+- Improve test coverage for error handling and invalid user inputs
 
 ---
 
 ## ✅ Summary
 
-- Extensive automated testing implemented
-- Unit and integration tests cover core functionality
-- CI/CD pipeline ensures tests run continuously
-- Security testing applied to authentication and API access
+- Basic automated testing was implemented using Kotlin
+- Unit tests were used to check core logic, such as cart total calculation and inventory update logic
+- Input validation tests were added for empty inputs, negative values and invalid quantities
+- A basic integration test was added to check that the products page loads successfully
+- Manual frontend testing was used to check page navigation and layout
 
-Testing is actively used throughout development to improve reliability and maintain code quality.
+Testing helped improve the reliability of the project and made it easier to find simple errors before pushing changes to GitHub.
