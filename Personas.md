@@ -1,6 +1,6 @@
 # 👤 Personas
 
-User personas representing the key people who will use the system. Updated as we learn more about our users.
+User personas representing the key people who will use the system. Room to update in future as we learn more about the sites user base.
 
 ---
 
@@ -11,32 +11,32 @@ User personas representing the key people who will use the system. Updated as we
 | | |
 |---|---|
 | **Name** | George Smith |
-| **Age** | Not specified |
+| **Age** | 37 |
 | **Occupation** | Parent / Household shopper |
 | **Tech Comfort** | Medium |
 | **Location** | Home-based (online grocery shopping) |
 
-### 🎯 Goals
+### Goals
 - Complete weekly food shopping quickly and efficiently
 - Stay within household budget
 - Ensure correct or acceptable substitutions when items are unavailable
 
-### 😤 Frustrations / Pain Points
+### Frustrations / Pain Points
 - Incorrect or unsuitable substitutions (sometimes disables substitutions entirely)
 - Inaccurate stock information causing wasted time selecting items
 - Repetitive weekly ordering of the same products
 
-### 💡 Motivations
+### Motivations
 - Save time on household shopping
 - Maintain consistent household food supply
 - Avoid unnecessary stress during ordering
 
-### 📱 Behaviours & Context
+### Behaviours & Context
 - Shops weekly from home
 - Reuses previous shopping lists
 - Prioritises speed and accuracy over browsing or discovery
 
-### 🗒️ Notes
+### Notes
 - Has low interest in marketing or product discovery
 - Focused purely on efficiency and reliability
 
@@ -54,27 +54,27 @@ User personas representing the key people who will use the system. Updated as we
 | **Tech Comfort** | High |
 | **Location** | Urban / mobile-first user |
 
-### 🎯 Goals
+### Goals
 - Place a quick and reliable grocery order
 - Receive confirmed delivery within available time slots
 - Track order status clearly (confirmed → dispatched → delivered)
 
-### 😤 Frustrations / Pain Points
+### Frustrations / Pain Points
 - Cluttered mobile interface makes navigation difficult
 - Difficulty editing or cancelling orders after placement
 - Privacy concerns around saving payment details
 
-### 💡 Motivations
+### Motivations
 - Convenience due to limited free time
 - Fast checkout experience
 - Reliable delivery tracking
 
-### 📱 Behaviours & Context
+### Behaviours & Context
 - Shops on mobile while multitasking
 - Often places orders late after work
 - Needs fast decision-making and checkout flow
 
-### 🗒️ Notes
+### Notes
 - Does not want to understand backend processes
 - Prefers minimal interaction and clear UI
 
@@ -92,30 +92,22 @@ User personas representing the key people who will use the system. Updated as we
 | **Tech Comfort** | Low / Medium / High |
 | **Location** | |
 
-### 🎯 Goals
+### Goals
 - 
 - 
 
-### 😤 Frustrations / Pain Points
+### Frustrations / Pain Points
 - 
 - 
 
-### 💡 Motivations
+### Motivations
 - 
 - 
 
-### 📱 Behaviours & Context
+### Behaviours & Context
 - 
 - 
 
-### 🗒️ Notes
+### Notes
 
 ---
-
-## Persona 4 — [Optional placeholder for future expansion]
-
-> _Add additional personas if needed_
-
----
-
-<!-- Add more personas as needed by copying the template above -->
