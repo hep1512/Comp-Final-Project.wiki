@@ -21,23 +21,21 @@ Copy a row into the relevant table, or add a new section if it fits a new area o
 
 ---
 
-## 🏠 Core Features — [Feature Area Name]
-
-> Replace this heading with your main feature area (e.g. "Dashboard", "Booking", "Messaging")
+## 🛒 Customer Features — Shopping & Browsing
 
 | ID | Persona | When... | I want to... | So I can... | Priority |
 |---|---|---|---|---|---|
-| JS-010 | | | | | |
-| JS-011 | | | | | |
+| JS-010 | Customer | When I want to place an order | view the prices of similar items that I am searching for | know I am getting a good deal and choose the best product | High |
+| JS-011 | Customer | When I am browsing for a product | view key information such as quantity, ingredients, and allergens | ensure the product is suitable for me | High |
 
 ---
 
-## 📊 [Second Feature Area]
+## 👨‍💼 Employee Features — Order & Inventory Management
 
 | ID | Persona | When... | I want to... | So I can... | Priority |
 |---|---|---|---|---|---|
-| JS-020 | | | | | |
-| JS-021 | | | | | |
+| JS-020 | Employee | When I need to help a customer with their order | view order details including products, product codes, time of order, and total price | resolve customer concerns and provide accurate order updates | High |
+| JS-021 | Employee | When I need to stock up | view inventory and identify stock issues | prioritise restocking and quickly address shortages | High |
 
 ---
 
