@@ -16,7 +16,7 @@ Copy the relevant template below, fill it in, and paste it at the **top** of the
 
 ### Retrospective — Sprint Meeting | 05/05/2026
 
-**Attendees:** Name, Name, Name
+**Attendees:** Junhao Shen, 
 
 #### ✅ What Went Well
 
