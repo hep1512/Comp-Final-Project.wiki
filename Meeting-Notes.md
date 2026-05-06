@@ -35,7 +35,6 @@ Copy the relevant template below, fill it in, and paste it at the **top** of the
 - Check the testing page and make sure it only includes features we actually implemented.
 
 #### 📊 Sprint Velocity / Notes
-> Brief summary of what was completed vs planned
 
 --- In this meeting, we reviewed the project progress and compared what was completed with what was still planned. The main focus was identifying missing work and deciding what needed to be improved before submission.
 
@@ -67,7 +66,6 @@ Copy the relevant template below, fill it in, and paste it at the **top** of the
 - Keep updating the documentation so it matches the actual project work.
 
 #### 📊 Sprint Velocity / Notes
-> Brief summary of what was completed vs planned
 
 --- In this meeting, we mainly checked the middle-stage progress of the project. Some frontend and backend work had been started, but we still needed to connect parts together and begin testing. The meeting helped us see what was missing and what needed to be finished next.
 
@@ -96,7 +94,6 @@ Copy the relevant template below, fill it in, and paste it at the **top** of the
 - Start setting up the project structure in GitHub.
 
 #### 📊 Sprint Velocity / Notes
-> Brief summary of what was completed vs planned
 
 --- This was the first meeting for the project. We mainly discussed the project idea, possible features, tools and team roles. The main goal was to understand what we needed to build and prepare for the next stage of development.
 
