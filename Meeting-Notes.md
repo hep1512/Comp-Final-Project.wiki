@@ -75,7 +75,7 @@ Copy the relevant template below, fill it in, and paste it at the **top** of the
 
 ### Retrospective — Sprint Meeting | 15/03/2026
 
-**Attendees:** Junhao Shen, Henry Payne
+**Attendees:** Junhao Shen, Henry Payne, Ella Ford, Charlelie Chagas Poinsot
 
 #### ✅ What Went Well
 
