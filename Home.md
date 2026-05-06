@@ -45,10 +45,10 @@ Welcome to the supermarket project wiki. This is our team's documentation hub.
 
 ## 🔗 Quick Links
 
-- [Repository](../../)
-- [Issues](../../issues)
-- [Pull Requests](../../pulls)
-- [Project Board](../../projects)
+- [Repository](../)
+- [Issues](../issues)
+- [Pull Requests](../pulls)
+- [Project Board](../projects)
 
 ---
 
