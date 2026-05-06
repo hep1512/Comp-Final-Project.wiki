@@ -48,13 +48,13 @@ User personas representing the key people who will use the system. Room to updat
 
 ---
 
-## Persona 2 — Amy
+## Persona 2 — Amy Hughes
 
 > "I just want to quickly order groceries and know they’ll arrive on time."
 
 | | |
 |---|---|
-| **Name** | Amy |
+| **Name** | Amy Hughes |
 | **Age** | 29 |
 | **Occupation** | Full-time worker |
 | **Tech Comfort** | High |
@@ -92,37 +92,87 @@ User personas representing the key people who will use the system. Room to updat
 
 ---
 
-## Persona 3 — [Name]
+---
 
-> _"Quote"_
+## Persona 3 — Dan Wilson
+
+> "I need to quickly find orders and stock information so I can help customers without delays."
 
 | | |
 |---|---|
-| **Name** | |
-| **Age** | |
-| **Occupation** | |
-| **Tech Comfort** | Low / Medium / High |
-| **Location** | |
+| **Name** | Dan Wilson |
+| **Age** | 22 |
+| **Occupation** | Store Employee / Warehousing staff |
+| **Tech Comfort** | Medium |
+| **Location** | In-store / warehouse environment |
 
 ### Goals
-- 
-- 
+- Quickly access customer order details
+- Identify stock availability and product issues
+- Support customers efficiently during queries
 
 ### Frustrations / Pain Points
-- 
-- 
+- Slow or unclear access to order information leads to inaccuracies packing orders
+- Difficulty locating stock issues quickly can lead to Dan not being able to finish his shift on time
+- Missing or inaccurate product data frustrates Dan as he does not like to waste his time
 
 ### Motivations
-- 
-- 
+- Provide fast and accurate customer support
+- Reduce delays in order handling
+- Keep store operations running smoothly
 
 ### Behaviours & Context
-- 
-- 
+- Works in a fast-paced environment
+- Frequently switches between customer support and stock tasks
+- Relies on system accuracy to make decisions
 
-### 🔗 Linked Job Stories
-- 
+### Linked Job Stories
+- JS-020 (View full customer order details)
+- JS-021 (Identify stock issues and inventory levels)
+- JS-022 (Update stock information accurately)
 
 ### Notes
+- Efficiency and accuracy are the most important factors
+
+---
+
+## Persona 4 — James Bradley
+
+> "I need clear insights into sales performance so I can understand what products are performing well."
+
+| | |
+|---|---|
+| **Name** | James Bradley |
+| **Age** | 40 |
+| **Occupation** | Store Manager / Business Analyst |
+| **Tech Comfort** | High |
+| **Location** | Office / remote management access |
+
+### Goals
+- View sales performance across time periods
+- Identify best-selling and least-selling products
+- Make data-driven decisions on stock and pricing
+
+### Frustrations / Pain Points
+- Lack of clear visualisation of sales data
+- Difficulty identifying trends quickly
+- No immediate insight into product performance
+
+### Motivations
+- Improve store profitability
+- Optimise stock levels and reduce waste
+- Make informed business decisions
+
+### Behaviours & Context
+- Regularly reviews performance reports
+- Uses data to guide purchasing and stock strategy
+- Prefers visual dashboards (graphs/charts)
+
+### Linked Job Stories
+- JS-023 (View sales graphs and analytics)
+- JS-024 (Analyse popular and unpopular products)
+
+### Notes
+- Focused on strategic decisions rather than day-to-day operations
 
 ---
