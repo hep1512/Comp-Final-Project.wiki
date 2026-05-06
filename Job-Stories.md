@@ -45,6 +45,15 @@ Job stories are linked to personas where relevant.
 
 ---
 
+## Business & Analytics Features
+
+| ID | Persona | When... | I want to... | So I can... | Priority |
+|---|---|---|---|---|---|
+| JS-023 | Employee / Admin | When reviewing store performance | view graphs and analytics of sales data | understand business performance and make informed decisions | Medium |
+| JS-024 | Employee / Admin | When analysing product performance | view most popular and least popular items | optimise stock levels and improve profitability | Medium |
+
+---
+
 ## Notes & Decisions
 
 - Job stories prioritised based on user, employee and admin requirements
