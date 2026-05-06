@@ -28,6 +28,21 @@ Welcome to the supermarket project wiki. This is our team's documentation hub.
 
 ---
 
+---
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose | Notes |
+| --- | --- | --- |
+| Kotlin + Ktor | Backend REST API | Lightweight, asynchronous framework used to build RESTful services with a modular structure |
+| JWT (JSON Web Tokens) | Authentication & Authorization | Stateless authentication mechanism used to securely manage user sessions and API access |
+| Neon PostgreSQL | Database storage | Serverless PostgreSQL database hosted on Neon, providing scalable and persistent cloud-based storage |
+| HTML | Frontend markup | Core structure for all portal pages |
+| CSS | Frontend styling | Custom styles with responsive, accessible design considerations |
+| JavaScript | Frontend interactivity | Handles dynamic rendering, basket management, form validation, and API fetch calls |
+
+---
+
 ## 🔗 Quick Links
 
 - [Repository](../../)
