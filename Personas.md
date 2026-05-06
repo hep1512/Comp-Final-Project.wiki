@@ -36,6 +36,12 @@ User personas representing the key people who will use the system. Room to updat
 - Reuses previous shopping lists
 - Prioritises speed and accuracy over browsing or discovery
 
+### 🔗 Linked Job Stories
+- JS-011 (Product information like allergens/ingredients)
+- JS-012 (Basket review and editing before checkout)
+- JS-013 (Personalised recommendations to reduce repetitive ordering)
+- JS-010 (Price comparison when placing orders)
+
 ### Notes
 - Has low interest in marketing or product discovery
 - Focused purely on efficiency and reliability
@@ -74,6 +80,12 @@ User personas representing the key people who will use the system. Room to updat
 - Often places orders late after work
 - Needs fast decision-making and checkout flow
 
+### 🔗 Linked Job Stories
+- JS-002 (Secure login for quick access)
+- JS-012 (Basket management for fast checkout)
+- JS-011 (Clear product information for quick decisions)
+- JS-013 (Recommendations to reduce time searching)
+
 ### Notes
 - Does not want to understand backend processes
 - Prefers minimal interaction and clear UI
@@ -106,6 +118,9 @@ User personas representing the key people who will use the system. Room to updat
 
 ### Behaviours & Context
 - 
+- 
+
+### 🔗 Linked Job Stories
 - 
 
 ### Notes
