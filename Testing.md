@@ -1,18 +1,18 @@
 # 🧪 Testing
 
-This page outlines the testing strategy used throughout the project, including automated testing, integration testing, and continuous integration.
+This page outlines the testing strategy used during the project, including automated testing, basic integration testing, and manual UI testing.
 
 ---
 
 ## 🎯 Testing Strategy
 
-Testing is integrated throughout development to ensure reliability, correctness, and security of the application.
+Testing was used to check the reliability, correctness, and basic security of the application. We focused on testing core logic, important routes, and user input handling.
 
 We use:
-- Unit testing for core logic
-- Integration testing for API and database interactions
-- Manual testing for UI flows
-- Continuous testing via GitHub Actions (CI/CD)
+- Unit testing for core logic, such as cart total calculation and inventory updates.
+- Input validation testing for edge cases, such as empty inputs, negative values, and invalid quantities.
+- Basic integration testing to check important routes, such as the products page loading correctly.
+- Manual testing for UI flows, such as opening pages, checking navigation, and making sure key features work.
 
 ---
 
