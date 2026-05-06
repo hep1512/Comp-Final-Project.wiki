@@ -11,7 +11,7 @@ Job stories are linked to personas where relevant.
 | ID | Persona | When... | I want to... | So I can... | Priority |
 |---|---|---|---|---|---|
 | JS-001 | Customer | When I create an account | securely register with my details | access personalised features and place orders | High |
-| JS-002 | Customer | When I log in | securely authenticate using my credentials | access my account and order history | High |
+| JS-002 | Customer | When I log in | securely log in using my credentials | access my account and order history | High |
 
 ---
 
@@ -19,7 +19,7 @@ Job stories are linked to personas where relevant.
 
 | ID | Persona | When... | I want to... | So I can... | Priority |
 |---|---|---|---|---|---|
-| JS-010 | Customer | When I want to place an order | view the prices of similar items that I am searching for | know I am getting a good deal and choose the best product | High |
+| JS-010 | Customer | When I want to place an order | view the prices of similar items that I am searching for | know I am getting a good deal and choose the best product | Medium |
 | JS-011 | Customer | When I am browsing for a product | view key information such as quantity, ingredients, and allergens | ensure the product is suitable for me | High |
 | JS-012 | Customer | When I add items to my basket | review and update my selected items | manage my order before checkout | High |
 
@@ -30,7 +30,7 @@ Job stories are linked to personas where relevant.
 | ID | Persona | When... | I want to... | So I can... | Priority |
 |---|---|---|---|---|---|
 | JS-020 | Employee | When I need to help a customer with their order | view order details including products, product codes, time of order, and total price | resolve customer concerns and provide accurate order updates | High |
-| JS-021 | Employee | When I need to stock up | view inventory and identify stock issues | prioritise restocking and quickly address shortages | High |
+| JS-021 | Employee | When I need to stock up | view inventory and identify stock issues | prioritise restocking and quickly address shortages | Medium |
 | JS-022 | Employee | When managing inventory | update stock levels in the system | ensure product availability is accurate for customers | High |
 
 ---
