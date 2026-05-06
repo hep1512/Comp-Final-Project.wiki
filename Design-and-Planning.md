@@ -1,25 +1,33 @@
 # 🎨 Design & Planning
 
-Wireframes, UI decisions, architecture planning, and technical choices — all tracked here as the project progresses.
+Wireframes, UI decisions, architecture planning, and technical choices.
 
 ---
 
-## 🗺️ System Overview
+## System Overview
 
-> Describe the system in a few sentences. What does it do? Who uses it?
+The supermarket system is a full-stack web application that allows customers to browse products, manage a basket, and place grocery orders online. It also provides internal tools for employees to manage orders and inventory, and for administrators to analyse sales performance.
 
----
+The system is designed for three main user groups:
+- **Customers**, who shop for groceries and manage their orders
+- **Employees**, who handle orders and stock management
+- **Administrators**, who review sales data and business performance
 
-## 🖥️ Tech Stack
+The application uses a Kotlin + Ktor backend with JWT-based authentication and a Neon PostgreSQL database for persistent data storage and an easily expandable data solution. The frontend is built using HTML, CSS and JavaScript to provide a responsive and user-friendly interface across devices.
+
+Overall, the system aims to streamline the online grocery shopping process while supporting efficient store operations and data first decision making.
+
+## Tech Stack
 
 | Layer | Technology | Notes / Reason |
 |---|---|---|
-| Frontend | | |
-| Backend | | |
-| Database | | |
-| Hosting / Deployment | | |
-| Version Control | Git / GitHub | |
-| Testing | | |
+| Frontend | HTML + CSS | Used to structure and style the user interface, ensuring a responsive and accessible design across devices |
+| Backend | Kotlin + Ktor | Lightweight backend framework to and handle business logic efficiently |
+| Authentication | JWT | Secure authentication method used to securely manage user sessions and protect API endpoints |
+| Database | Neon PostgreSQL | Cloud-based serverless PostgreSQL database used for persistent storage |
+| Hosting / Deployment | Currently Local Only | Application runs locally during development |
+| Version Control | Git / GitHub | Used for source control, collaboration, and version tracking throughout development |
+| Testing | Gradle | Build tool used to run automated tests and manage project dependencies, including test execution |
 
 ---
 
