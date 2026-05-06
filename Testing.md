@@ -53,7 +53,6 @@ Security testing was considered by checking how the system handles invalid or un
    - Empty username input
    - Negative quantity values
    - Negative price values
-   - Very large quantity values
    - Special characters in username
 - Error handling:
    - Tests check that invalid values are detected
