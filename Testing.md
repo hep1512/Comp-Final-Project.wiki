@@ -66,28 +66,15 @@ Security testing was considered by checking how the system handles invalid or un
 
 ## 🌐 Frontend Testing
 
-Manual testing is used to validate user experience:
+Manual testing was used to check the main user experience and page navigation.
 
+We tested:
 - Navigation between pages
-- Basket functionality
-- Form validation
-- API error handling
+- Products page loading
+- Cart page and order page access
+- Basic form/input behaviour
+- Layout and page display
 
----
-
-## 🔁 Continuous Integration (CI/CD)
-
-Testing is integrated into development using GitHub Actions.
-
-### ✔️ Workflow includes:
-- Running all automated tests on every push
-- Preventing merges if tests fail
-- Ensuring stability of main branch
-
-This ensures tests are:
-- Run frequently
-- Used to catch issues early
-- Part of the development workflow
 
 ---
 
