@@ -36,7 +36,7 @@ User personas representing the key people who will use the system. Room to updat
 - Reuses previous shopping lists
 - Prioritises speed and accuracy over browsing or discovery
 
-### 🔗 Linked Job Stories
+### Linked Job Stories
 - JS-011 (Product information like allergens/ingredients)
 - JS-012 (Basket review and editing before checkout)
 - JS-013 (Personalised recommendations to reduce repetitive ordering)
