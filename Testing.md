@@ -80,12 +80,15 @@ We tested:
 
 ## 📊 Test Coverage
 
-- Wide range of unit and integration tests implemented
-- Core functionality fully covered:
-  - Authentication
-  - API endpoints
-  - Database operations
-- Focus on high-risk and critical features
+- Basic unit tests were implemented for core logic
+- Basic integration testing was used to check important routes
+- Input validation and edge cases were tested, including:
+   - Empty inputs
+   - Negative values
+   - Invalid quantities
+   - Special characters
+- Manual frontend testing was used to check page navigation and layout
+- Further testing could be added in the future for login, checkout, and database operations
 
 ---
 
@@ -93,10 +96,10 @@ We tested:
 
 | Feature | Test Case | Expected Result |
 |--------|----------|----------------|
-| Login | Valid credentials | JWT token returned |
-| Login | Invalid credentials | Error response |
-| Basket | Add item | Item stored correctly |
-| API | Unauthorized request | Access denied (401) |
+| Cart | Calculate total price | Correct total is returned |
+| Inventory | Reduce stock after order | Stock value is updated correctly |
+| Products page | Load products route | Page returns successful response |
+| Frontend navigation | Open main pages manually | Pages display and navigation works |
 
 ---
 
