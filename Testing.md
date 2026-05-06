@@ -45,30 +45,24 @@ Examples:
 
 ---
 
-## 🔐 Authentication & Security Testing
+## 🔐 Input Validation & Security Testing
 
-Security testing is implemented to ensure safe access control:
+Security testing was considered by checking how the system handles invalid or unusual input. The aim was to reduce unexpected behaviour and prevent invalid data being accepted.
 
-- JWT validation:
-  - Valid tokens grant access
-  - Invalid/expired tokens are rejected
-- Protected endpoints tested for unauthorized access
-- Input validation to prevent malformed data
-
----
-
-## 🗄️ Database Testing
-
-Database interactions are tested through integration tests:
-
-- CRUD operations verified
-- Data persistence checked
-- Edge cases tested:
-  - Missing fields
-  - Duplicate entries
-  - Invalid data types
+- Input validation testing:
+   - Empty username input
+   - Negative quantity values
+   - Negative price values
+   - Very large quantity values
+   - Special characters in username
+- Error handling:
+   - Tests check that invalid values are detected
+   - The system should not accept impossible values such as negative prices or negative item quantities
+- Basic route testing:
+   - Important routes, such as the products page, were tested to make sure they return a successful response
 
 ---
+
 
 ## 🌐 Frontend Testing
 
