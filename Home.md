@@ -1,10 +1,10 @@
-# 📚 Supermarket Wiki — Home
+# Supermarket Wiki — Home
 
 Welcome to the supermarket project wiki. This is our team's documentation hub.
 
 ---
 
-## 🗂️ Contents
+## Contents
 
 | Section | Description |
 |---|---|
@@ -13,11 +13,12 @@ Welcome to the supermarket project wiki. This is our team's documentation hub.
 | [Personas](Personas) | User personas developed from research |
 | [Design & Planning](Design-and-Planning) | Wireframes, UI decisions, and planning docs |
 | [Testing](Testing) | Manual and automated testing via Kotlin and GitHub |
+| [Accessibility](Accessibility) | Accessibility features, audit and the solutions that we made |
 | [Database Diagrams](Database-Diagrams) | ER diagrams and schema documentation |
 
 ---
 
-## 👥 Team Members
+## Team Members
 
 | Name | GitHub | Role |
 |---|---|---|
@@ -30,7 +31,7 @@ Welcome to the supermarket project wiki. This is our team's documentation hub.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Technology | Purpose | Notes |
 | --- | --- | --- |
@@ -43,7 +44,7 @@ Welcome to the supermarket project wiki. This is our team's documentation hub.
 
 ---
 
-## 🔗 Quick Links
+## Quick Links
 
 - [Repository](../)
 - [Issues](../issues)
