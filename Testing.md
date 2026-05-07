@@ -1,10 +1,10 @@
-# 🧪 Testing
+# Testing
 
 This page outlines the testing strategy used during the project, including automated testing, basic integration testing, and manual UI testing.
 
 ---
 
-## 🎯 Testing Strategy
+## Testing Strategy
 
 Testing was used to check the reliability, correctness, and basic security of the application. We focused on testing core logic, important routes, and user input handling.
 
@@ -16,11 +16,11 @@ We use:
 
 ---
 
-## ⚙️ Automated Testing
+## Automated Testing
 
 Automated tests are implemented using Kotlin testing tools and Ktor’s test engine.
 
-### ✅ Unit Tests
+### Unit Tests
 - Validate basic logic and input handling
 - Fast and isolated
 - Examples:
@@ -30,7 +30,7 @@ Automated tests are implemented using Kotlin testing tools and Ktor’s test eng
    - Negative value validation
    - Invalid quantity validation
 
-### 🔗 Integration Tests
+### Integration Tests
 - Test simple request → response behaviour
 - Used to check that important pages/routes load correctly
 - Include:
@@ -45,7 +45,7 @@ Examples:
 
 ---
 
-## 🔐 Input Validation & Security Testing
+## Input Validation & Security Testing
 
 Security testing was considered by checking how the system handles invalid or unusual input. The aim was to reduce unexpected behaviour and prevent invalid data being accepted.
 
@@ -63,7 +63,7 @@ Security testing was considered by checking how the system handles invalid or un
 ---
 
 
-## 🌐 Frontend Testing
+## Frontend Testing
 
 Manual testing was used to check the main user experience and page navigation.
 
@@ -77,7 +77,7 @@ We tested:
 
 ---
 
-## 📊 Test Coverage
+## Test Coverage
 
 - Basic unit tests were implemented for core logic
 - Basic integration testing was used to check important routes
@@ -91,7 +91,7 @@ We tested:
 
 ---
 
-## 🧪 Example Test Cases
+## Example Test Cases
 
 | Feature | Test Case | Expected Result |
 |--------|----------|----------------|
@@ -102,7 +102,7 @@ We tested:
 
 ---
 
-## 🚧 Future Improvements
+## Future Improvements
 
 - Add more integration tests for full user flows, such as login, cart and checkout
 - Add GitHub Actions CI/CD so tests can run automatically on every push
@@ -110,7 +110,7 @@ We tested:
 
 ---
 
-## ✅ Summary
+## Summary
 
 - Basic automated testing was implemented using Kotlin
 - Unit tests were used to check core logic, such as cart total calculation and inventory update logic
