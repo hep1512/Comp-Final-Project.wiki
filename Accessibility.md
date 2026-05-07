@@ -41,7 +41,52 @@ The project follows accessibility best practices inspired by:
 
 ---
 
-# ⌨️ Keyboard Accessibility
+## Accessibility Audit 07/05/2026
+
+An accessibility audit was conducted on the supermarket system using a combination of automated and manual testing methods.
+
+### Testing Methods Used
+
+| Tool / Method | Purpose |
+|---|---|
+| WAVE Accessibility Tool | Automated accessibility analysis and WCAG issue detection |
+| Browser Developer Tools | Inspect semantic HTML structure, accessibility tree, and colour contrast |
+| Keyboard Testing | Manual testing of keyboard navigation and focus visibility |
+
+### Key Findings
+
+| Issue | Description | Priority |
+|---|---|---|
+| Missing page language | Pages used `<html>` without a `lang="en"` attribute | High |
+| Missing form labels | Some forms relied on placeholders instead of proper labels | High |
+| Missing label associations | Certain `<label>` elements were not linked using `for` and `id` attributes | High |
+| Colour contrast failures | Warning/error colours did not meet WCAG AA contrast requirements | Medium |
+| Limited keyboard focus styling | No dedicated `:focus-visible` styling for interactive elements | Medium |
+| Repeated button names | Buttons such as “Add to Cart” lacked descriptive accessible labels | Medium |
+| Missing viewport meta tag | Pages lacked responsive viewport configuration | Medium |
+
+### Planned Improvements
+
+The following fixes were identified as quick accessibility improvements:
+
+1. Add `lang="en"` to all HTML pages
+2. Add viewport meta tags for responsive accessibility
+3. Properly associate all form labels and inputs
+4. Add visible `:focus-visible` styles
+5. Improve warning and error colour contrast
+6. Add descriptive `aria-label` values to repeated actions
+
+---
+
+Designing an accessible supermarket platform is a core part of ensuring all users can successfully browse products, manage orders, and interact with the system regardless of ability, device, or assistive technology.
+
+This page outlines the accessibility goals, standards, implementation decisions, and future improvements for the project.
+
+---
+
+
+
+# Keyboard Accessibility
 
 The application is designed to be fully navigable using a keyboard.
 
@@ -52,47 +97,6 @@ Features include:
 - Accessible navigation menus
 - Keyboard-friendly forms and buttons
 - No keyboard traps
-
-### Planned Testing
-
-- Tab navigation walkthroughs
-- Form interaction testing
-- Focus visibility checks
-
----
-
-# 🗣️ Screen Reader Support
-
-Semantic HTML is used throughout the frontend to improve compatibility with screen readers.
-
-Examples include:
-
-```html
-<header>
-<nav>
-<main>
-<section>
-<button>
-<form>
-<label>
-```
-
-Additional accessibility support includes:
-
-- Descriptive form labels
-- Accessible button text
-- Proper heading hierarchy (`h1` → `h2` → `h3`)
-- ARIA labels where required
-
-Example:
-
-```html
-<button aria-label="Remove item from basket">
-    Remove
-</button>
-```
-
----
 
 # Colour & Visual Accessibility
 
@@ -156,20 +160,6 @@ Example:
 
 ---
 
-# Accessibility Testing
-
-Accessibility testing is performed during development using:
-
-| Method | Purpose |
-|---|---|
-| Manual Keyboard Testing | Ensure keyboard usability |
-| Responsive Testing | Verify mobile accessibility |
-| Browser Developer Tools | Inspect accessibility structure |
-| Lighthouse Audits | Automated accessibility scoring |
-| Screen Reader Testing (Planned) | Validate assistive technology support |
-
----
-
 # Technical Accessibility Decisions
 
 | Decision | Reason |
@@ -203,7 +193,7 @@ Useful resources used during development:
 - WCAG 2.1 Guidelines
 - MDN Accessibility Documentation
 - W3C Web Accessibility Initiative (WAI)
-- Lighthouse Accessibility Audits
+- WAVE Accessibility Tool Documentation
 
 ---
 
