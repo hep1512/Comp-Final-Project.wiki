@@ -33,11 +33,11 @@ Overall, the system aims to streamline the online grocery shopping process while
 
 ## Site Map
 
-Unauthenticated
+`Unauthenticated`
 |-- /login
 `-- /register
 
-Authenticated customer
+`Authenticated customer`
 |-- /dashboard
 |-- /products
 |   `-- /products/{id}
@@ -45,7 +45,7 @@ Authenticated customer
 |-- /checkout
 `-- /orders
 
-Employee
+`Employee`
 |-- /dashboard
 |-- /products
 |-- /cart
@@ -53,7 +53,7 @@ Employee
 |-- /inventory
 `-- /picklists
 
-Admin
+`Admin`
 |-- /dashboard
 |-- /products
 |-- /cart
