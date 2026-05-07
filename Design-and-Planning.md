@@ -1,4 +1,4 @@
-# 🎨 Design & Planning
+# Design & Planning
 
 Wireframes, UI decisions, architecture planning, and technical choices.
 
@@ -31,82 +31,70 @@ Overall, the system aims to streamline the online grocery shopping process while
 
 ---
 
-## 🧱 Architecture Overview
+## Site Map
 
-> Add a diagram here (drag in an image, or use a Mermaid diagram block)
+Unauthenticated
+|-- /login
+`-- /register
 
-```
-[Client] --> [Web Server / API] --> [Database]
-```
+Authenticated customer
+|-- /dashboard
+|-- /products
+|   `-- /products/{id}
+|-- /cart
+|-- /checkout
+`-- /orders
 
-Or paste an architecture diagram image here.
+Employee
+|-- /dashboard
+|-- /products
+|-- /cart
+|-- /orders
+|-- /inventory
+`-- /picklists
 
----
+Admin
+|-- /dashboard
+|-- /products
+|-- /cart
+|-- /orders
+|-- /inventory
+|-- /picklists
+|-- /admin
+|-- /admin/users
+|-- /admin/products/add
+`-- /analytics
+    `-- /analytics/download
 
-## 🖼️ Wireframes & UI Design
 
-### Version [X] — DD/MM/YYYY
+## UI Design
 
-> Add screenshots or sketches here (drag images into the GitHub Wiki editor)
+### Version [1.0.0] — 07/05/2026
 
-**Screen: [Name e.g. Login Page]**
-> Image here
+Login Screen
+<img width="1920" height="1026" alt="image" src="https://github.com/user-attachments/assets/c365df84-dfd5-4921-ac34-3458cdd0f860" />
+
+Warehousing Picklists
+<img width="1127" height="857" alt="image" src="https://github.com/user-attachments/assets/17b772f9-4f65-49ff-945a-4a36c20a1c95" />
+
+Admin Panel / Sales data
+<img width="1167" height="610" alt="image" src="https://github.com/user-attachments/assets/2c9784e3-f064-4df2-a934-af7f6289a00c" />
+
+Products browsing
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/88509809-88a3-4004-89a8-777a836121e7" />
+
 
 **Notes / Decisions:**
-- 
-- 
+- Accessibility compliant, Bold text, Colour scheme accessible, UI works with mobile devices and zoom functionality
 
 ---
 
-### Version [X] — DD/MM/YYYY
+## Wireframes
 
-**Screen: [Name]**
-> Image here
+### Version [1.0.0] — 07/05/2026
+### Final Site wireframes
 
-**Notes / Decisions:**
-- 
-- 
+### Version [0.0.0] - March 2026
+### Original design site wireframes
 
----
 
-## 🎨 UI Design Decisions
-
-| Decision | Options Considered | Chosen | Reason |
-|---|---|---|---|
-| Colour Scheme | | | |
-| Typography | | | |
-| Component Library | | | |
-| Navigation Style | | | |
-
----
-
-## 📅 Project Plan & Milestones
-
-| Sprint | Dates | Goal | Status |
-|---|---|---|---|
-| Sprint 1 | DD/MM – DD/MM | | ⬜ Not Started |
-| Sprint 2 | DD/MM – DD/MM | | ⬜ Not Started |
-| Sprint 3 | DD/MM – DD/MM | | ⬜ Not Started |
-| Sprint 4 | DD/MM – DD/MM | | ⬜ Not Started |
-
-> Status key: ⬜ Not Started · 🟡 In Progress · ✅ Done
-
----
-
-## 🔧 Technical Decisions Log
-
-Track important technical decisions so future-you knows why you made them.
-
-| Date | Decision | Alternatives | Reason |
-|---|---|---|---|
-| DD/MM | | | |
-| DD/MM | | | |
-
----
-
-## 🗒️ Planning Notes
-
-> Any rough notes, ideas, or things to revisit
-
-- 
-- 
