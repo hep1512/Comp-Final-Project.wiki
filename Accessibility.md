@@ -26,7 +26,7 @@ The project follows accessibility best practices inspired by:
 
 ---
 
-# 🧱 Accessibility Strategy
+# Accessibility Strategy
 
 | Area | Approach |
 |---|---|
