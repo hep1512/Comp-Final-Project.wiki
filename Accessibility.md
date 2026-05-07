@@ -41,7 +41,7 @@ The project follows accessibility best practices inspired by:
 
 ---
 
-## Accessibility Audit 07/05/2026
+## Accessibility Audit - Henry 07/05/2026
 
 An accessibility audit was conducted on the supermarket system using a combination of automated and manual testing methods.
 
