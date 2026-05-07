@@ -4,12 +4,6 @@ All team meetings and sprint retrospectives are logged here in reverse chronolog
 
 ---
 
-## How to Add Notes
-
-Copy the relevant template below, fill it in, and paste it at the **top** of the appropriate section.
-
----
-
 ## 🔄 Sprint Retrospectives
 
 ---
