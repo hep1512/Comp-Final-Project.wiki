@@ -198,3 +198,13 @@ DATA TYPES:
 - Quantities | INT | Stock is always whole numbers
 - Flags | BOOLEAN | Cleaner than INT 0/1
 - Daily analytics | DATE | No time component needed
+
+Constraints
+
+NOT NULL — on every column that must always have a value
+CHECK — base_price >= 0, quantity > 0
+UNIQUE — emails, SKUs, category slugs
+FOREIGN KEY — prevents orphaned records
+ON DELETE CASCADE — deleting a user deletes their addresses
+ON DELETE RESTRICT — blocks deleting a product that has order history
+ON DELETE SET NULL — deleting a picker's account nulls their picking list assignment, list stays intact
