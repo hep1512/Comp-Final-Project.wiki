@@ -186,7 +186,9 @@ Indexing
 - Partial unique index on addresses(user_id) WHERE is_default = TRUE, enforces one default address per user at database level
 - Trigram index on products.name using pg_trgm, supports partial search (e.g. "app" matches "Fresh Apples"), a standard B-tree index can't do this
 - Status and date indexes on orders.status, orders.placed_at, stock_movements.created_at, daily_sales_summary.sale_date, these columns are filtered, constantly in queries
-- 
+
+
+DATA TYPES:
 
 - Use case | Type | Why
 - Primary keys | UUID | Non-guessable, no coordination needed
