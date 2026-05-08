@@ -1,4 +1,4 @@
-# 🗄️ Database Diagrams
+# Database Diagrams
 
 ER diagrams, schema definitions, and data design decisions. Updated as the database evolves.
 
@@ -169,7 +169,7 @@ erDiagram
 
 ---
 
-## 🗒️ Design Notes
+## Design Notes
 
 > Normalisation
 Designed to Third Normal Form (3NF), every column depends only on the primary key of its table.
