@@ -178,6 +178,13 @@ Designed to Third Normal Form (3NF), every column depends only on the primary ke
 - unit_price on order_items is intentional denormalisation, price is copied at order time so historical totals stay correct when product prices change later
 - daily_sales_summary is a pre-aggregated reporting table, avoids expensive GROUP BY queries on order_items every time the analytics page loads, standard data warehousing pattern
 
+Indexing
 
+- Primary keys, automatically indexed by PostgreSQL on every id column
+- All foreign keys are indexed user_id, product_id, order_id etc speeds up joins
+- Unique indexes on users.email, products.sku, categories.slug, warehouse_stock(warehouse_id, product_id), picking_lists.order_id
+- Partial unique index on addresses(user_id) WHERE is_default = TRUE, enforces one default address per user at database level
+- Trigram index on products.name using pg_trgm, supports partial search (e.g. "app" matches "Fresh Apples"), a standard B-tree index can't do this
+- Status and date indexes on orders.status, orders.placed_at, stock_movements.created_at, daily_sales_summary.sale_date, these columns are filtered, constantly in queries
 - 
 - 
