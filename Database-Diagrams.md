@@ -214,6 +214,16 @@ Why did I choose Why Neon PostgreSQL?
 - Local PostgreSQL install failed on Windows 
 - pgAdmin wouldn't launch
 - Switched to Neon as a cloud-hosted PostgreSQL alternative
-- No local setup needed — SQL Editor built into the browser
+- No local setup needed, SQL Editor built into the browser
 - Connection via JDBC using sslmode=require and channel_binding=require
 
+Seed Data Required
+The database schema alone isn't enough to run the app, seed data must be inserted manually via the Neon SQL Editor in this order:
+
+- 1: categories — must exist before products
+- 2: warehouses — must exist before warehouse_stock
+- 3: products — requires category_id from step 1
+- 4: warehouse_stock — requires both warehouse and product IDs
+- 5: users — test accounts for customer, picker, admin roles
+
+Order matters because of foreign key constraints, inserting products before categories will fail.
