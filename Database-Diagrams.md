@@ -208,3 +208,11 @@ FOREIGN KEY — prevents orphaned records
 ON DELETE CASCADE — deleting a user deletes their addresses
 ON DELETE RESTRICT — blocks deleting a product that has order history
 ON DELETE SET NULL — deleting a picker's account nulls their picking list assignment, list stays intact
+
+Why did I choose Why Neon PostgreSQL?
+
+Local PostgreSQL install failed on Windows — pgAdmin wouldn't launch
+Switched to Neon as a cloud-hosted PostgreSQL alternative
+No local setup needed — SQL Editor built into the browser
+Connection via JDBC using sslmode=require and channel_binding=require
+
