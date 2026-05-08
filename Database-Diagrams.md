@@ -171,7 +171,13 @@ erDiagram
 
 ## 🗒️ Design Notes
 
-> Decisions about normalisation, indexing, naming conventions, etc.
+> Normalisation
+Designed to Third Normal Form (3NF), every column depends only on the primary key of its table.
+- Separate tables for products and categories  product stores category_id not the category name, so renaming a category updates everywhere automatically
+- Separate table for addresses, users can have multiple saved addresses without duplicating user data
+- unit_price on order_items is intentional denormalisation, price is copied at order time so historical totals stay correct when product prices change later
+- daily_sales_summary is a pre-aggregated reporting table, avoids expensive GROUP BY queries on order_items every time the analytics page loads, standard data warehousing pattern
+
 
 - 
 - 
