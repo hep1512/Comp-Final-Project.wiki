@@ -4,9 +4,9 @@ ER diagrams, schema definitions, and data design decisions. Updated as the datab
 
 ---
 
-## Current Schema Version: v[X] — DD/MM/YYYY
+## Current Schema Version:
 
-> Paste your ER diagram image here (drag into the GitHub Wiki editor), or use a Mermaid diagram
+
 
 ### ER Diagram
 
