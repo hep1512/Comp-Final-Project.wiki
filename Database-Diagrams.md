@@ -249,3 +249,8 @@ Orders & Cart
 - OrderRepository: creates orders and order items in the database
 - Auto-creates a default delivery address if user has none (fixes foreign key constraint)
 - Order history now stays across server restarts
+
+Stock Management
+
+- StockRepository: updates quantity_available in Neon when inventory page is updated
+- Stock status (In stock / Low stock / Out of stock) calculated live from actual quantity in database
