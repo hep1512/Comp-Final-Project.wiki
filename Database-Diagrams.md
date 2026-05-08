@@ -187,4 +187,35 @@ Indexing
 - Trigram index on products.name using pg_trgm, supports partial search (e.g. "app" matches "Fresh Apples"), a standard B-tree index can't do this
 - Status and date indexes on orders.status, orders.placed_at, stock_movements.created_at, daily_sales_summary.sale_date, these columns are filtered, constantly in queries
 - 
-- 
+
+<html>
+<body>
+<!--StartFragment-->
+Use case | Type | Why
+-- | -- | --
+Primary keys | UUID | Non-guessable, no coordination needed
+Money/prices | NUMERIC(10,2) | Exact decimals — never use FLOAT for money
+Timestamps | TIMESTAMPTZ | Includes timezone info
+Text | TEXT | No length limit, simpler than VARCHAR
+Quantities | INT | Stock is always whole numbers
+Flags | BOOLEAN | Cleaner than INT 0/1
+Daily analytics | DATE | No time component needed
+
+<!--EndFragment-->
+</body>
+</html><html>
+<body>
+<!--StartFragment-->
+Use case | Type | Why
+-- | -- | --
+Primary keys | UUID | Non-guessable, no coordination needed
+Money/prices | NUMERIC(10,2) | Exact decimals — never use FLOAT for money
+Timestamps | TIMESTAMPTZ | Includes timezone info
+Text | TEXT | No length limit, simpler than VARCHAR
+Quantities | INT | Stock is always whole numbers
+Flags | BOOLEAN | Cleaner than INT 0/1
+Daily analytics | DATE | No time component needed
+
+<!--EndFragment-->
+</body>
+</html>
