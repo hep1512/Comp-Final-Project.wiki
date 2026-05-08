@@ -254,3 +254,9 @@ Stock Management
 
 - StockRepository: updates quantity_available in Neon when inventory page is updated
 - Stock status (In stock / Low stock / Out of stock) calculated live from actual quantity in database
+
+Analytics
+
+- AnalyticsRepository: best sellers, sales by category, low stock alerts, sales over time
+- Three Chart.js charts on the analytics page: bar chart, pie chart, line chart
+- Separate /analytics route accessible to admin only
