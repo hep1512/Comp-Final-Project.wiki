@@ -12,77 +12,160 @@ ER diagrams, schema definitions, and data design decisions. Updated as the datab
 
 ```mermaid
 erDiagram
-    USER {
-        int id PK
-        string name
-        string email
-        string password_hash
-        datetime created_at
+    users {
+        uuid id PK
+        text email
+        text password_hash
+        text first_name
+        text last_name
+        text role
+        bool is_active
+        timestamptz created_at
+    }
+    addresses {
+        uuid id PK
+        uuid user_id FK
+        text line1
+        text city
+        text postcode
+        bool is_default
+        timestamptz created_at
+    }
+    categories {
+        uuid id PK
+        text name
+        text slug
+        uuid parent_id FK
+        int sort_order
+        timestamptz created_at
+    }
+    products {
+        uuid id PK
+        text name
+        text description
+        uuid category_id FK
+        numeric base_price
+        text sku
+        text image_url
+        bool is_active
+        timestamptz created_at
+    }
+    warehouses {
+        uuid id PK
+        text name
+        text address
+        text postcode
+        bool is_active
+        timestamptz created_at
+    }
+    warehouse_stock {
+        uuid id PK
+        uuid warehouse_id FK
+        uuid product_id FK
+        int quantity_available
+        int quantity_reserved
+        int low_stock_threshold
+        timestamptz updated_at
+    }
+    stock_movements {
+        uuid id PK
+        uuid warehouse_id FK
+        uuid product_id FK
+        int quantity_delta
+        text movement_type
+        uuid performed_by FK
+        timestamptz created_at
+    }
+    stock_reservations {
+        uuid id PK
+        uuid order_id FK
+        uuid warehouse_stock_id FK
+        int quantity_reserved
+        timestamptz reserved_at
+        timestamptz expires_at
+        timestamptz released_at
+    }
+    orders {
+        uuid id PK
+        uuid user_id FK
+        uuid address_id FK
+        uuid warehouse_id FK
+        text status
+        numeric subtotal
+        numeric delivery_fee
+        numeric total_amount
+        text stripe_payment_id
+        timestamptz placed_at
+        timestamptz delivered_at
+    }
+    order_items {
+        uuid id PK
+        uuid order_id FK
+        uuid product_id FK
+        uuid substituted_by FK
+        int quantity
+        numeric unit_price
+        text status
+        timestamptz created_at
+    }
+    order_adjustments {
+        uuid id PK
+        uuid order_id FK
+        uuid order_item_id FK
+        text reason
+        numeric amount
+        text stripe_refund_id
+        timestamptz created_at
+    }
+    picking_lists {
+        uuid id PK
+        uuid order_id FK
+        uuid picker_id FK
+        text status
+        timestamptz assigned_at
+        timestamptz completed_at
+    }
+    picking_list_items {
+        uuid id PK
+        uuid picking_list_id FK
+        uuid order_item_id FK
+        text pick_status
+        uuid substitute_product_id FK
+        int quantity_picked
+        text picker_note
+    }
+    daily_sales_summary {
+        uuid id PK
+        date sale_date
+        uuid product_id FK
+        uuid category_id FK
+        int units_sold
+        numeric revenue
+        numeric avg_7day_units
+        timestamptz updated_at
     }
 
-    EXAMPLE_TABLE {
-        int id PK
-        int user_id FK
-        string field_one
-        string field_two
-        datetime created_at
-    }
-
-    USER ||--o{ EXAMPLE_TABLE : "has many"
+    users ||--o{ addresses : "has"
+    users ||--o{ orders : "places"
+    addresses ||--o{ orders : "delivers to"
+    categories ||--o{ products : "contains"
+    categories ||--o{ categories : "parent of"
+    products ||--o{ order_items : "included in"
+    products ||--o{ warehouse_stock : "stored as"
+    products ||--o{ stock_movements : "tracked by"
+    products ||--o{ daily_sales_summary : "summarised in"
+    warehouses ||--o{ warehouse_stock : "holds"
+    warehouses ||--o{ orders : "fulfils"
+    warehouse_stock ||--o{ stock_reservations : "reserved from"
+    orders ||--o{ order_items : "contains"
+    orders ||--o{ order_adjustments : "adjusted by"
+    orders ||--o{ stock_reservations : "reserves"
+    orders ||--|| picking_lists : "generates"
+    order_items ||--o| order_items : "substituted by"
+    picking_lists ||--o{ picking_list_items : "has"
+    order_items ||--|| picking_list_items : "picked as"
+    categories ||--o{ daily_sales_summary : "summarised in"
 ```
-
-> 💡 GitHub Wiki renders Mermaid diagrams natively. Replace the above with your actual tables.
-
----
-
-## 📋 Table Definitions
-
-### `users`
-
-| Column | Type | Constraints | Description |
-|---|---|---|---|
-| `id` | INT | PK, AUTO_INCREMENT | Unique user ID |
-| `name` | VARCHAR(100) | NOT NULL | Display name |
-| `email` | VARCHAR(255) | NOT NULL, UNIQUE | Login email |
-| `password_hash` | VARCHAR(255) | NOT NULL | Hashed password |
-| `created_at` | DATETIME | DEFAULT NOW() | Account creation timestamp |
-
----
-
-### `[table_name]`
-
-| Column | Type | Constraints | Description |
-|---|---|---|---|
-| `id` | INT | PK, AUTO_INCREMENT | |
-| `user_id` | INT | FK → users.id | |
-| | | | |
-
----
-
-### `[table_name]`
-
-| Column | Type | Constraints | Description |
-|---|---|---|---|
-| `id` | INT | PK, AUTO_INCREMENT | |
-| | | | |
-
----
-
-## 🔗 Relationships Summary
-
-| Relationship | Type | Notes |
-|---|---|---|
-| users → [table] | One-to-Many | |
-| [table] → [table] | Many-to-Many | Junction table: `[table_name]` |
-
----
-
-## 📜 Schema Change Log
-
-| Version | Date | Change | Reason |
-|---|---|---|---|
-| v1 | DD/MM | Initial schema | |
-| v2 | DD/MM | | |
 
 ---
 
