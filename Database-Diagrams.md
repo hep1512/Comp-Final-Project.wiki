@@ -227,3 +227,11 @@ The database schema alone isn't enough to run the app, seed data must be inserte
 - 5: users — test accounts for customer, picker, admin roles
 
 Order matters because of foreign key constraints, inserting products before categories will fail.
+
+
+Products
+
+- Connected products page to Neon: replaced hardcoded sampleProducts list
+- ProductRepository: fetches live products with stock status calculated from warehouse_stock
+- addProduct(): admin can add new products via a form, saves to Neon with stock automatically created
+- Added image URL support: products can display images from a URL
