@@ -235,3 +235,10 @@ Products
 - ProductRepository: fetches live products with stock status calculated from warehouse_stock
 - addProduct(): admin can add new products via a form, saves to Neon with stock automatically created
 - Added image URL support: products can display images from a URL
+
+Users & Auth
+
+- Connected login to Neon: replaced in-memory userStore
+- UserRepository: finds users, hashes passwords, creates users
+- Register page: new customers can sign up, saves to Neon
+- Seeded 3 test users: (customer, employee, admin) directly into the database
