@@ -242,3 +242,10 @@ Users & Auth
 - UserRepository: finds users, hashes passwords, creates users
 - Register page: new customers can sign up, saves to Neon
 - Seeded 3 test users: (customer, employee, admin) directly into the database
+
+Orders & Cart
+
+- Connected checkout to Neon: orders and order items save permanently
+- OrderRepository: creates orders and order items in the database
+- Auto-creates a default delivery address if user has none (fixes foreign key constraint)
+- Order history now stays across server restarts
