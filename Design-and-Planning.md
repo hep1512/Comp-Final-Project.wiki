@@ -93,8 +93,16 @@ Products browsing
 
 ### Version [1.0.0] — 07/05/2026
 ### Final Site wireframes
+<img width="826" height="661" alt="image" src="https://github.com/user-attachments/assets/ece91d32-a05d-4beb-9182-42f8771ef179" />
+<img width="1027" height="290" alt="image" src="https://github.com/user-attachments/assets/6b9ab058-5994-4c64-af62-755ba2e5ce0c" />
+<img width="1030" height="314" alt="image" src="https://github.com/user-attachments/assets/4ec1f086-9d8e-41bc-b791-12853bb1f88a" />
+<img width="616" height="343" alt="image" src="https://github.com/user-attachments/assets/5f4648af-d5a5-4898-9f04-dd8441701b90" />
+
 
 ### Version [0.0.0] - March 2026
 ### Original design site wireframes
+<img width="809" height="783" alt="image" src="https://github.com/user-attachments/assets/b5338213-6784-489c-abff-db3668d8d3a5" />
+<img width="785" height="421" alt="image" src="https://github.com/user-attachments/assets/6c30f30e-db73-4cd5-9dd9-9e1c03918f56" />
+
 
 
