@@ -51,22 +51,22 @@ User personas representing the key people who will use the system. Room to updat
 ## Persona 2 — Amy Hughes
 
 > "I just want to quickly order groceries and know they’ll arrive on time."
-
+### This user requires keyboard navigation
 | | |
 |---|---|
 | **Name** | Amy Hughes |
 | **Age** | 29 |
 | **Occupation** | Full-time worker |
-| **Tech Comfort** | High |
-| **Location** | Urban / mobile-first user |
+| **Tech Comfort** | High - Keyboard only user |
+| **Location** | Urban |
 
 ### Goals
 - Place a quick and reliable grocery order
 - Receive confirmed delivery within available time slots
-- Track order status clearly (confirmed → dispatched → delivered)
+- Track order status clearly (confirmed)
 
 ### Frustrations / Pain Points
-- Cluttered mobile interface makes navigation difficult
+- Keyboard traps make it difficult for her to navigate some sites
 - Difficulty editing or cancelling orders after placement
 - Privacy concerns around saving payment details
 
